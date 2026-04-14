@@ -68,11 +68,8 @@ A real-time environmental data monitoring system using ESP32 and sensors.
 
 ## 📫 Contact
 
-* LinkedIn: (paste your link here)
-* Email: (your email here)
+* Email: mayank.jareda04@gmail.com
 
 ---
-
-## 📌 Note
 
 I enjoy building practical systems and continuously improving them through experimentation and iteration. Currently exploring advanced applications of drones in disaster management.
